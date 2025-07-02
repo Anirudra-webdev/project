@@ -1,0 +1,159 @@
+/* Reset basic styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background-color: #f9fafc;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #3b82f6;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 0.5rem;
+}
+
+header nav a {
+  color: white;
+  margin: 0 1rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+.login{
+    color: #2563eb;
+    /* margin: 0 1rem; */
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.singup{
+    color: #2563eb;
+    /* margin: 0 1rem; */
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+background-image: url(project.jpg.avif);
+background-size:cover;
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 3rem;
+  color: #e5e7eb;
+}
+
+.sub{
+    color: #1b1e24;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.notes-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.note-card {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.note-card:hover {
+  transform: translateY(-5px);
+}
+
+.note-card h3 {
+  margin-bottom: 1rem;
+  color: #3b82f6;
+}
+
+.note-card p {
+  margin-bottom: 1rem;
+}
+
+.note-card a {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  background-color: #3b82f6;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+}
+
+.note-card a:hover {
+  background-color: #2563eb;
+}
+
+/* .foot{
+    background: linear-gradient(135deg, #6B73FF 0%, #000DFF 100%
+100%
+} */
+
+.hero{
+    background: linear-gradient(135deg, #6B73FF 0%, #000DFF 100%
+100%
+);
+text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.cta-button {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  text-decoration: none;
+  background-color: white;
+  color: #2575FC;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: rgb(212, 212, 212);
+  color: #1a5fd7;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #e5e7eb;
+  margin-top: 3rem;
+}
